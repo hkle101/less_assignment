@@ -1,0 +1,54 @@
+@red: #F61801;
+@blue: #3A00FF;
+@green: #168001;
+@purple: #800080;
+@nav_color: #F8A501;
+@background_color: #BEBEBE;
+
+.bordered() {
+  border: 2px solid black;
+  border-radius: 8px;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: @background_color;
+}
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: @nav_color;
+  padding: 15px;
+  text-align: center;
+}
+
+.container {
+  margin-top: 80px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px;
+  height: 60vh;
+}
+
+.box(@color, @size) {
+  background-color: @color;
+  width: (@size * 1px);
+  height: (@size * 1px);
+  .bordered();
+}
+
+.box-red    { .box(@red, 100); }
+.box-blue   { .box(@blue, 200); }
+.box-green  { .box(@green, 250); }
+.box-purple { .box(@purple, 50); }
+footer {
+    background-color: white;
+    text-align: center;
+    height: 40px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
